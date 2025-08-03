@@ -1,0 +1,13 @@
+{
+    "name": "smartbotai",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@slack/bolt": "^3.15.0",
+        "dotenv": "^16.0.3",
+        "axios": "^1.6.0"
+    }
+}
